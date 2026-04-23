@@ -1,0 +1,21 @@
+Criar:
+
+cima = 0;
+baixo = 0;
+esquerda = 0;
+direita = 0;
+veloc = 3;
+hveloc =0;
+vveloc =0;
+
+Etapa;
+cima = keyboard_check(ord("W")) //do progrma checar se você pressionou o W
+baixo = keyboard_check(ord("S"))
+esquerda = keyboard_check(ord("A"))
+direita = keyboard_check(ord("D"))
+
+Vveloc = (baixo - cima) * veloc;
+hveloc = ( direita - esquerda) 
+
+y+= vveloc
+x+= hveloc
